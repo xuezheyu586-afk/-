@@ -1,3 +1,5 @@
+由于拍摄时没有对应场地，所以我将带有mpu6050在main里的有关代码注释掉了，正常来说在8路灰度寻到线的时候，会有20度左右的偏移角度
+
 ## Example Summary
 
 Empty project using DriverLib.
