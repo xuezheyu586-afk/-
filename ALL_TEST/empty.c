@@ -1,5 +1,5 @@
 #include "ti_msp_dl_config.h"
-#include "DebugUART.h"
+#include "DebugUart.h"
 #include "stdio.h"
 #include "Motor.h"
 #include "Timer.h"
