@@ -1,3 +1,18 @@
+# MSPM0G3507 巡线小车
+
+工程包含八路灰度巡线、编码器测速、双轮 PID、MPU6050 驱动和串口调试。当前 `ALL_TEST/empty.c` 中 MPU6050 初始化及陀螺仪转向段保持注释状态。
+
+## 工程入口与验证
+
+- 主程序：`ALL_TEST/empty.c`；应用代码：`ALL_TEST/UserCode/`。
+- Keil 工程：`ALL_TEST/keil/empty_LP_MSPM0G3507_nortos_keil.uvprojx`，记录的目标为 MSPM0G3507、ARM Compiler 6.18；需本机安装相应 TI SDK。
+- SysConfig 配置：`ALL_TEST/empty.syscfg`；生成配置：`ALL_TEST/ti_msp_dl_config.c` 与 `.h`。
+- 电脑端回归：在根目录运行 `python -m unittest discover -s tests -v`，需要 Python 3 和 C99 编译器（默认 `cc`，可通过 `CC` 指定）。该测试编译实际串口字符串函数，并模拟字节发送。
+
+本轮维护记录与板测步骤见 [维护记录](docs/MAINTENANCE_2026-12-03.md)。原控制参数、引脚、主循环及已注释功能保持现状；本环境未进行完整 Keil 编译或硬件实测。
+
+## 原项目备注与 TI 模板说明
+
 由于拍摄时没有对应场地，所以我将带有mpu6050在main里的有关代码注释掉了，正常来说在8路灰度寻到线的时候，会有20度左右的偏移角度
 
 ## Example Summary
